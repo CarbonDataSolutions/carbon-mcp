@@ -1,5 +1,7 @@
 # Carbon MCP connector
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-carbondatasolutions-carbon-mcp-1ee580c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-carbondatasolutions-carbon-mcp-1ee580c0)
+
 carbon.talent is a global data and AI talent platform. Verified data talent, ready to interview.
 
 **Listing name:** carbon.talent  
